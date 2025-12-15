@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Cache and output
+cache/
+highlights/
+ffmpeg/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
