@@ -1,4 +1,4 @@
-# YouTube Highlight Extractor
+#     ClipCatcher - YouTube Highlight Extractor
 
 This application automatically extracts the most valuable moments (highlights) from a YouTube video using AI-powered content analysis, and generates a condensed highlights video.
 
